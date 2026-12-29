@@ -1,0 +1,9 @@
+Package: com.usuario.popcolor
+Name: PopColor
+Version: 0.1
+Architecture: iphoneos-arm64
+Description: Hace que Pop estalle con el color de dotto++
+Maintainer: usuario
+Author: usuario
+Section: Tweaks
+Depends: mobilesubstrate
